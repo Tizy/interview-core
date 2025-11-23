@@ -12,7 +12,7 @@ public class InterviewController {
 
     @GetMapping("interview")
     public String testEndPpoint() {
-        return new String("This is a test endpoint for interview application, commit successful!");
+        return new String("This is a test endpoint for interview application!");
     }
     
     
